@@ -1,0 +1,10 @@
+{
+  "name": "Halcyon No. 5",
+  "short_name": "Halcyon",
+  "description": "A vintage typewriter at a walnut writing desk by the sea.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "background_color": "#0c0a08",
+  "theme_color": "#14110e",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
